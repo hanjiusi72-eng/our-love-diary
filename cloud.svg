@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="240" viewBox="0 0 1440 240" preserveAspectRatio="none">
+<defs>
+<filter id="f" x="-10%" y="-20%" width="120%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".085" numOctaves="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7"/></filter>
+<linearGradient id="a" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fffdf8"/><stop offset=".4" stop-color="#f2f8ff"/><stop offset="1" stop-color="#e2effc"/></linearGradient>
+</defs>
+<g filter="url(#f)">
+<path fill="#eaf5ff" opacity=".58" d="M-30 36Q95 -24 170 52Q239 23 298 78Q396 36 463 86Q531 67 578 83Q666 51 747 88Q824 52 901 82Q972 46 1033 66Q1072 26 1149 52Q1230 1 1306 37Q1399 -14 1471 32V254H-30Z"/>
+<path fill="url(#a)" d="M-25 54Q64 22 124 69Q209 33 276 92Q350 59 413 99Q485 60 552 96Q635 61 713 101Q776 66 858 95Q915 70 980 90Q1068 43 1139 76Q1186 39 1261 63Q1322 17 1380 45Q1442 20 1484 29L1480 260H-25Z"/>
+</g></svg>
